@@ -1,4 +1,4 @@
-# 📊 Relatório de Vendas e Lucro com Power BI
+# Relatório de Vendas e Lucro com Power BI
 
 Projeto feito durante a **Formação Power BI Analyst** da [DIO](https://www.dio.me/), no desafio de projeto do módulo *Criando um Relatório de Vendas Elegante com Power BI*.
 
